@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="320" viewBox="0 0 820 320" role="img" aria-label="Aziz Fakhrul, full-stack developer in West Java. Diagram: a Next.js storefront sends requests to a C# .NET API, which feeds a Vue CRM, and responses flow back.">
+<style>
+  text { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace; }
+</style>
+<defs>
+  <pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#1C2128"/></pattern>
+</defs>
+
+<rect x="1" y="1" width="818" height="318" rx="12" fill="#0D1117" stroke="#30363D" stroke-width="2"/>
+<rect x="2" y="2" width="816" height="316" rx="11" fill="url(#dots)"/>
+
+<!-- name -->
+<text x="40" y="70" font-size="32" font-weight="700" fill="#E6EDF3">Aziz Fakhrul</text>
+<line x1="40" y1="86" x2="270" y2="86" stroke="#3FB950" stroke-width="3" stroke-dasharray="230" stroke-dashoffset="230">
+  <animate attributeName="stroke-dashoffset" values="230;0;0;230" keyTimes="0;.12;.9;1" dur="8s" repeatCount="indefinite"/>
+</line>
+<text x="40" y="114" font-size="15" fill="#8B949E">full-stack developer / West Java, Indonesia</text>
+<text x="780" y="70" font-size="13" fill="#3FB950" text-anchor="end">// rebuilds stores, builds the rest</text>
+
+<!-- static connectors -->
+<g stroke="#30363D" stroke-width="2" stroke-dasharray="4 5">
+  <line x1="240" y1="203" x2="310" y2="203"/><line x1="240" y1="227" x2="310" y2="227"/>
+  <line x1="510" y1="203" x2="580" y2="203"/><line x1="510" y1="227" x2="580" y2="227"/>
+</g>
+
+<!-- nodes: border lights up when a packet arrives (4s cycle) -->
+<rect x="40" y="168" width="200" height="94" rx="10" fill="#161B22" stroke="#30363D" stroke-width="2">
+  <animate attributeName="stroke" values="#3FB950;#30363D;#30363D;#58A6FF" keyTimes="0;.12;.88;1" dur="4s" repeatCount="indefinite"/>
+</rect>
+<rect x="310" y="168" width="200" height="94" rx="10" fill="#161B22" stroke="#30363D" stroke-width="2">
+  <animate attributeName="stroke" values="#30363D;#30363D;#3FB950;#30363D;#30363D;#58A6FF;#30363D;#30363D" keyTimes="0;.22;.26;.38;.72;.76;.88;1" dur="4s" repeatCount="indefinite"/>
+</rect>
+<rect x="580" y="168" width="200" height="94" rx="10" fill="#161B22" stroke="#30363D" stroke-width="2">
+  <animate attributeName="stroke" values="#30363D;#30363D;#3FB950;#30363D;#30363D" keyTimes="0;.47;.51;.63;1" dur="4s" repeatCount="indefinite"/>
+</rect>
+
+<g font-size="11" fill="#8B949E" letter-spacing="1">
+  <text x="58" y="192">01 FRONT END</text><text x="328" y="192">02 BACK END</text><text x="598" y="192">03 INTERNAL</text>
+</g>
+<g font-size="19" font-weight="700" fill="#E6EDF3">
+  <text x="58" y="220">Storefront</text><text x="328" y="220">API</text><text x="598" y="220">CRM</text>
+</g>
+<g font-size="12" fill="#3FB950">
+  <text x="58" y="246">Next.js  React  TS</text><text x="328" y="246">C#  .NET</text><text x="598" y="246">Vue  .NET</text>
+</g>
+<g font-size="12" fill="#6E7681" text-anchor="middle">
+  <text x="140" y="290">where customers shop</text>
+  <text x="410" y="290">orders, stock, logic</text>
+  <text x="680" y="290">where the team follows up</text>
+</g>
+
+<!-- packets: request goes right (green), response comes back (blue) -->
+<circle r="4.5" fill="#3FB950" opacity="0">
+  <animateMotion path="M240,203 H310" keyPoints="0;0;1;1" keyTimes="0;0.001;.25;1" dur="4s" repeatCount="indefinite"/>
+  <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;.01;.24;.25;1" dur="4s" repeatCount="indefinite"/>
+</circle>
+<circle r="4.5" fill="#3FB950" opacity="0">
+  <animateMotion path="M510,203 H580" keyPoints="0;0;1;1" keyTimes="0;.25;.5;1" dur="4s" repeatCount="indefinite"/>
+  <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;.25;.26;.49;.5;1" dur="4s" repeatCount="indefinite"/>
+</circle>
+<circle r="4.5" fill="#58A6FF" opacity="0">
+  <animateMotion path="M580,227 H510" keyPoints="0;0;1;1" keyTimes="0;.5;.75;1" dur="4s" repeatCount="indefinite"/>
+  <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;.5;.51;.74;.75;1" dur="4s" repeatCount="indefinite"/>
+</circle>
+<circle r="4.5" fill="#58A6FF" opacity="0">
+  <animateMotion path="M310,227 H240" keyPoints="0;0;1" keyTimes="0;.75;1" dur="4s" repeatCount="indefinite"/>
+  <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;.75;.76;.99;1" dur="4s" repeatCount="indefinite"/>
+</circle>
+</svg>
